@@ -1,8 +1,8 @@
-# American Eagle — автотест покупки
+# Ae-autotest
 
 ## Описание проекта
 
-Проект содержит UI-автотест интернет-магазина [American Eagle](https://www.ae.com/), написанный на Java с использованием Selenide и JUnit 5.
+Ae-autotest - это проект содержит UI-автотест интернет-магазина [American Eagle](https://www.ae.com/), написанный на Java с использованием Selenide и JUnit 5.
 
 Тест проверяет основной пользовательский сценарий покупки товара:
 
@@ -13,30 +13,6 @@
 5. Находит кнопку PayPal во встроенном iframe, нажимает её и проверяет переход на страницу PayPal.
 
 Тест предназначен для демонстрации автоматизации пользовательского сценария в браузере. Он не завершает оплату и не вводит платёжные данные.
-
-## Используемые технологии
-
-- Java 17
-- Maven
-- Selenide 7.18.2
-- JUnit Jupiter 5.13.4
-- Maven Surefire 3.5.3
-- Google Chrome
-
-## Требования для запуска
-
-Перед запуском установите:
-
-- JDK 17 или новее;
-- Apache Maven;
-- Google Chrome.
-
-Проверьте, что Java и Maven доступны из командной строки:
-
-```bash
-java -version
-mvn -version
-```
 
 ## Как запустить проект
 
@@ -69,18 +45,6 @@ target/surefire-reports/
 ```
 
 Основной текстовый отчёт находится в файле `target/surefire-reports/*.txt`.
-
-## Структура проекта
-
-```text
-Ae-autotest/
-├── pom.xml
-├── README.md
-└── src/
-    └── test/
-        └── java/
-            └── AeShoppingTest.java
-```
 
 ## Примечания
 
